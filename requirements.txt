@@ -1,0 +1,10 @@
+ultralytics>=8.3
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+opencv-python-headless>=4.8
+numpy>=1.24
+pandas>=2.0
+requests>=2.31
+roboflow>=1.1   # only needed to download the dataset
+httpx>=0.27     # only needed for FastAPI TestClient in the notebook
